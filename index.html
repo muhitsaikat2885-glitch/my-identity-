@@ -1,0 +1,1086 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101827">
+    <meta name="description" content="Muhit Alam Khan Saikat - Educator, Developer and Creative Professional. Explore Khan Quest digital identity and services.">
+
+    <title>Muhit Alam Khan Saikat | Khan Quest</title>
+
+    <!-- Google Fonts: Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         01. DIGITAL CARD MAIN CONTAINER
+    =========================================== -->
+
+    <main class="digital-card-container" id="digitalCard">
+
+        <!-- Background Effects Layer -->
+        <div class="background-effects">
+
+            <!-- Binary Rain / Code Rain Canvas -->
+            <canvas id="codeRain"></canvas>
+
+            <!-- Ambient Light Effects -->
+            <div class="ambient-light ambient-one"></div>
+            <div class="ambient-light ambient-two"></div>
+            <div class="ambient-light ambient-three"></div>
+
+            <!-- Floating Particles -->
+            <div class="particle-container" id="particleContainer"></div>
+
+        </div>
+
+
+        <!-- ==========================================
+             02. MAIN GLASS CARD
+        =========================================== -->
+
+        <section class="main-glass-card" id="mainGlassCard">
+
+            <!-- Glass Reflection -->
+            <div class="glass-reflection"></div>
+
+            <!-- Brand Header -->
+            <header class="brand-header">
+
+                <img
+                    src="logo.png"
+                    alt="Khan Quest Logo"
+                    class="brand-logo"
+                >
+
+                <div class="brand-text">
+                    <span class="brand-name">KHAN QUEST</span>
+                    <span class="brand-tagline">Learn. Explore. Excel.</span>
+                </div>
+
+<!-- KHAN QUEST SAVE & SHARE BUTTONS -->
+
+<div class="card-action-buttons">
+
+    <button
+        type="button"
+        id="saveCardBtn"
+        class="card-action-btn save-card-btn">
+
+        <span class="action-icon save-icon">
+    <svg viewBox="0 0 24 24" fill="none">
+        <path d="M12 3V15M7 10L12 15L17 10"
+              stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M5 17V20H19V17"
+              stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</span>
+       
+
+    </button>
+
+
+
+<button
+    type="button"
+    id="shareCardBtn"
+    class="card-action-btn share-card-btn">
+
+    <span class="action-icon share-icon">
+        <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="18" cy="5" r="3"
+                stroke="currentColor" stroke-width="2"/>
+            <circle cx="6" cy="12" r="3"
+                stroke="currentColor" stroke-width="2"/>
+            <circle cx="18" cy="19" r="3"
+                stroke="currentColor" stroke-width="2"/>
+            <path d="M8.7 10.5L15.3 6.5M8.7 13.5L15.3 17.5"
+                stroke="currentColor" stroke-width="2"
+                stroke-linecap="round"/>
+        </svg>
+    </span>
+
+</button>
+
+</div>
+
+<!-- END CARD ACTION BUTTONS -->
+
+
+            </header>
+
+
+            <!-- Profile Section -->
+            <section class="profile-section">
+
+                <div class="profile-image-wrapper">
+
+                    <div class="profile-glow"></div>
+
+                    <div class="profile-image-frame">
+
+                        <img
+                            src="profile.jpg"
+                            alt="Muhit Alam Khan Saikat"
+                            class="profile-image"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-information">
+
+                    <span class="profile-intro">
+                        DIGITAL IDENTITY
+                    </span>
+
+                    <h1 class="profile-name">
+                        MUHIT ALAM KHAN SAIKAT
+                    </h1>
+
+                    <p class="profile-designation">
+                        Educator <span>•</span> Developer
+                        <span>•</span> Creative Professional
+                    </p>
+
+                    <div class="profile-status">
+                        <span class="status-indicator"></span>
+                        Available for Projects
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+<!-- ==========================================
+     CONTACT BUTTON — MAIN CARD
+=========================================== -->
+
+<section class="contact-section">
+
+    <button
+        class="glass-action-button contact-button"
+        id="contactButton"
+        type="button"
+        aria-controls="contactPanel"
+        aria-expanded="false"
+    >
+
+        <span class="action-icon">
+            <i class="fa-solid fa-address-book"></i>
+        </span>
+
+        <span class="action-content">
+            <strong>CONTACT & SOCIAL</strong>
+            <small>Phone, WhatsApp and all social links</small>
+        </span>
+
+        <span class="action-arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+        </span>
+
+    </button>
+
+</section>
+
+
+            <!-- About Me Button -->
+            <section class="about-button-section">
+
+                <button
+                    class="glass-action-button about-button"
+                    id="aboutButton"
+                    type="button"
+                >
+
+                    <span class="action-icon">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                    </span>
+
+                    <span class="action-content">
+                        <strong>ABOUT ME</strong>
+                        <small>Discover my journey and qualifications</small>
+                    </span>
+
+                    <span class="action-arrow">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </span>
+
+                </button>
+
+            </section>
+
+
+            <!-- My Services Button -->
+            <section class="services-button-section">
+
+                <button
+                    class="glass-action-button services-button"
+                    id="servicesButton"
+                    type="button"
+                >
+
+                    <span class="action-icon">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </span>
+
+                    <span class="action-content">
+                        <strong>EXPLORE MY SERVICES</strong>
+                        <small>Discover what I can create for you</small>
+                    </span>
+
+                    <span class="action-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </button>
+
+            </section>
+
+
+            <!-- Card Footer -->
+            <footer class="card-footer">
+
+                <span>Designed with creativity</span>
+
+                <span class="footer-divider">|</span>
+
+                <span>Powered by Khan Quest</span>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+<!-- ==========================================
+     CONTACT & SOCIAL FULL SCREEN PANEL
+=========================================== -->
+
+<section
+    class="overlay-panel contact-panel"
+    id="contactPanel"
+    aria-hidden="true"
+>
+
+    <div class="panel-glass">
+
+        <!-- Panel Header -->
+
+        <header class="panel-header">
+
+            <div>
+                <span class="panel-eyebrow">
+                    LET'S CONNECT
+                </span>
+
+                <h2>Contact & Social</h2>
+            </div>
+
+            <button
+                class="panel-close-button"
+                id="closeContact"
+                type="button"
+                aria-label="Close Contact Panel"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </header>
+
+
+        <!-- Introduction -->
+
+        <div class="services-introduction">
+
+            <h3>Stay Connected With Me</h3>
+
+            <p>
+                Choose your preferred way to contact,
+                follow or connect with me.
+            </p>
+
+        </div>
+
+
+        <!-- 01. PHONE & WHATSAPP -->
+
+        <section class="contact-category">
+
+            <h3 class="contact-category-title">
+                <i class="fa-solid fa-phone"></i>
+                Phone & WhatsApp
+            </h3>
+
+            <div class="contact-links-grid">
+
+                <a
+                    href="tel:01787799205"
+                    class="contact-social-card"
+                    id="contactPhone"
+                    data-contact="phone"
+                >
+                    <span class="social-card-icon phone-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </span>
+
+                    <span>Phone Call</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+
+                <a
+                    href="https://wa.me/8801787799205"
+                    class="contact-social-card"
+                    id="contactWhatsApp"
+                    data-contact="whatsapp"
+                >
+                    <span class="social-card-icon whatsapp-icon">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </span>
+
+                    <span>WhatsApp</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 02. SOCIAL MEDIA -->
+
+        <section class="contact-category">
+
+            <h3 class="contact-category-title">
+                <i class="fa-solid fa-share-nodes"></i>
+                Social Media
+            </h3>
+
+            <div class="contact-links-grid">
+
+                <a
+                    href="https://www.facebook.com/muhitsaikat2885"
+                    class="contact-social-card"
+                    id="contactFacebook"
+                    data-contact="facebook"
+                >
+                    <span class="social-card-icon facebook-icon">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </span>
+
+                    <span>Facebook</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+
+                <a
+                    href="https://m.me/muhitsaikat2885"
+                    class="contact-social-card"
+                    id="contactMessenger"
+                    data-contact="messenger"
+                >
+                    <span class="social-card-icon messenger-icon">
+                        <i class="fa-brands fa-facebook-messenger"></i>
+                    </span>
+
+                    <span>Messenger</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+
+                <a
+                    href="https://www.linkedin.com/in/muhit-alam-khan-0baa96153/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BCav1kmBQTi%2BUtvUYOkNx8A%3D%3D"
+                    class="contact-social-card"
+                    id="contactLinkedIn"
+                    data-contact="linkedin"
+                >
+                    <span class="social-card-icon linkedin-icon">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </span>
+
+                    <span>LinkedIn</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+
+                <a
+                    href="https://t.me/Xphtt.com"
+                    class="contact-social-card"
+                    id="contactTelegram"
+                    data-contact="telegram"
+                >
+                    <span class="social-card-icon telegram-icon">
+                        <i class="fa-brands fa-telegram"></i>
+                    </span>
+
+                    <span>Telegram</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+
+                <a
+                    href="https://www.instagram.com/muhitsaikat/"
+                    class="contact-social-card"
+                    id="contactInstagram"
+                    data-contact="instagram"
+                >
+                    <span class="social-card-icon instagram-icon">
+                        <i class="fa-brands fa-instagram"></i>
+                    </span>
+
+                    <span>Instagram</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 03. EMAIL -->
+
+        <section class="contact-category">
+
+            <h3 class="contact-category-title">
+                <i class="fa-solid fa-envelope"></i>
+                Email Address
+            </h3>
+
+            <div class="contact-links-grid">
+
+                <a
+                    href="mailto:muhitsaikat2885@gmail.com"
+                    class="contact-social-card"
+                    id="contactGmail"
+                    data-contact="gmail"
+                >
+                    <span class="social-card-icon gmail-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </span>
+
+                    <span>Send an Email</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 04. WEBSITE -->
+
+        <section class="contact-category">
+
+            <h3 class="contact-category-title">
+                <i class="fa-solid fa-globe"></i>
+                Website
+            </h3>
+
+            <div class="contact-links-grid">
+
+                <a
+                    href="https://www.khan-quest.com"
+                    class="contact-social-card"
+                    id="contactWebsite"
+                    data-contact="website"
+                >
+                    <span class="social-card-icon website-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </span>
+
+                    <span>Khan Quest Website</span>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Panel Footer -->
+
+        <footer class="card-footer">
+            <span>Connect • Communicate • Create</span>
+        </footer>
+
+    </div>
+
+</section>
+
+
+    <!-- ==========================================
+         03. ABOUT ME FULL SCREEN PANEL
+    =========================================== -->
+
+    <section class="overlay-panel about-panel" id="aboutPanel" aria-hidden="true">
+
+        <div class="panel-glass">
+
+            <header class="panel-header">
+
+                <div>
+                    <span class="panel-eyebrow">GET TO KNOW ME</span>
+                    <h2>About Me</h2>
+                </div>
+
+                <button
+                    class="panel-close-button"
+                    id="closeAbout"
+                    type="button"
+                    aria-label="Close About Me"
+                >
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </header>
+
+
+            <div class="about-introduction">
+
+                <h3>My Journey, My Passion</h3>
+
+                <p>
+                    An educator and creative technology professional
+                    passionate about learning, innovation and
+                    meaningful digital experiences.
+                </p>
+
+            </div>
+
+
+            <!-- Academic Qualification -->
+            <div class="timeline-container" id="aboutTimeline">
+
+                <article class="timeline-item">
+
+                    <span class="timeline-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </span>
+
+                    <div class="timeline-content">
+
+                        <h3>Academic Background</h3>
+
+                        <h4>Honours & Master's in English Literature</h4>
+
+                        <p>
+                            Government Bangla College,
+                            Mirpur-1, Dhaka-1216.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="timeline-item">
+
+                    <span class="timeline-icon">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </span>
+
+                    <div class="timeline-content">
+
+                        <h3>Professional Experience</h3>
+
+                        <h4>Assistant Graphic Designer</h4>
+
+                        <p>
+                            Hammem Group — Dry Process.
+                            Two years of professional experience.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="timeline-item">
+
+                    <span class="timeline-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </span>
+
+                    <div class="timeline-content">
+
+                        <h3>Technical Education</h3>
+
+                        <h4>CodersTrust Bangladesh</h4>
+
+                        <p>
+                            Completed Frontend and Backend
+                            Development courses.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="timeline-item">
+
+                    <span class="timeline-icon">
+                        <i class="fa-solid fa-cloud"></i>
+                    </span>
+
+                    <div class="timeline-content">
+
+                        <h3>Artificial Intelligence</h3>
+
+                        <h4>Google Cloud</h4>
+
+                        <p>
+                            Completed courses on Generative AI
+                            and Descriptive AI.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="timeline-item">
+
+                    <span class="timeline-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </span>
+
+                    <div class="timeline-content">
+
+                        <h3>Additional Training</h3>
+
+                        <h4>Skill Development & English</h4>
+
+                        <p>
+                            Completed a Skill Development course
+                            and four levels at World English Institute.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="timeline-item">
+
+                    <span class="timeline-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </span>
+
+                    <div class="timeline-content">
+
+                        <h3>Current Location</h3>
+
+                        <h4>Ahmednagar, Mirpur-1</h4>
+
+                        <p>Dhaka, Bangladesh.</p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="current-activity">
+
+                <span class="activity-indicator"></span>
+
+                <p>
+                    Currently working in the education sector
+                    and as a developer.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         04. SERVICES FULL SCREEN PANEL
+    =========================================== -->
+
+    <section class="overlay-panel services-panel" id="servicesPanel" aria-hidden="true">
+
+        <div class="panel-glass">
+
+            <header class="panel-header">
+
+                <div>
+                    <span class="panel-eyebrow">WHAT I CAN CREATE FOR YOU</span>
+                    <h2>My Services</h2>
+                </div>
+
+                <button
+                    class="panel-close-button"
+                    id="closeServices"
+                    type="button"
+                    aria-label="Close Services"
+                >
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </header>
+
+
+            <div class="services-introduction">
+
+                <h3>Ideas into Digital Experiences</h3>
+
+                <p>
+                    Turning your ideas into interactive,
+                    engaging and customized digital solutions
+                    according to your vision and requirements.
+                </p>
+
+            </div>
+
+
+            <!-- Service Cards -->
+            <div class="services-grid" id="servicesGrid">
+
+                <article class="service-card" data-service="learning">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+
+                    <h3>Interactive Learning Resources</h3>
+
+                    <p>
+                        Transforming learning materials into
+                        engaging and interactive educational resources.
+                    </p>
+
+                    <button class="service-details-button" type="button">
+                        Explore Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </article>
+
+
+                <article class="service-card" data-service="quiz">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+                    <h3>Quiz & Practice Interfaces</h3>
+
+                    <p>
+                        Smart practice systems for memorization,
+                        understanding, revision and quick learning.
+                    </p>
+
+                    <button class="service-details-button" type="button">
+                        Explore Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </article>
+
+
+                <article class="service-card" data-service="website">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+
+                    <h3>Custom Website Development</h3>
+
+                    <p>
+                        Customized websites with client-selected
+                        designs, colors, pages and functionality.
+                    </p>
+
+                    <button class="service-details-button" type="button">
+                        Explore Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </article>
+
+
+                <article class="service-card" data-service="android">
+
+                    <div class="service-icon">
+                        <i class="fa-brands fa-android"></i>
+                    </div>
+
+                    <h3>Android Applications</h3>
+
+                    <p>
+                        Customized third-party Android applications
+                        based on client requirements.
+                    </p>
+
+                    <button class="service-details-button" type="button">
+                        Explore Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </article>
+
+
+                <article class="service-card" data-service="digital-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+
+                    <h3>Digital Visiting Cards</h3>
+
+                    <p>
+                        Personalized digital identity cards
+                        with interactive features and elegant designs.
+                    </p>
+
+                    <button class="service-details-button" type="button">
+                        Explore Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </article>
+
+
+                <article class="service-card" data-service="software">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+
+                    <h3>Custom Software Solutions</h3>
+
+                    <p>
+                        Customized software solutions.
+                        Any required paid API must be provided
+                        by the client.
+                    </p>
+
+                    <button class="service-details-button" type="button">
+                        Explore Details
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </article>
+
+            </div>
+
+
+            <!-- Service Details Dynamic Area -->
+            <div class="service-details-container" id="serviceDetails" hidden>
+
+                <button
+                    class="service-back-button"
+                    id="serviceBack"
+                    type="button"
+                >
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Services
+                </button>
+
+                <div id="serviceDetailsContent"></div>
+
+            </div>
+
+
+            <!-- Payment Section -->
+            <section class="payment-section">
+
+                <div class="payment-heading">
+
+                    <span class="panel-eyebrow">SUPPORT & PAYMENT</span>
+
+                    <h3>Make a Payment</h3>
+
+                    <p>Choose your preferred payment method.</p>
+
+                </div>
+
+
+                <div class="payment-options">
+
+                    <button class="payment-button bkash-button" id="bkashPayment" type="button">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>bKash</span>
+                    </button>
+
+                    <button class="payment-button nagad-button" id="nagadPayment" type="button">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Nagad</span>
+                    </button>
+
+                    <button class="payment-button rocket-button" id="rocketPayment" type="button">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Rocket</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Project Delivery Note -->
+            <div class="delivery-note">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <p>
+                    Committed to quality work and timely delivery.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         05. SOCIAL MEDIA LINKS AREA
+    =========================================== -->
+
+    <div class="social-links-data" id="socialLinksData" hidden>
+
+        <!-- Social media links will be configured in JavaScript -->
+
+    </div>
+
+
+    <!-- ==========================================
+         06. NOTIFICATION AREA
+    =========================================== -->
+
+    <div
+        class="notification-container"
+        id="notificationContainer"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+
+    <!-- ==========================================
+         07. MAIN JAVASCRIPT
+    =========================================== -->
+
+    <script src="script.js"></script>
+
+<!-- KHAN QUEST SOCIAL SHARE PANEL -->
+
+<div id="kqSharePanel" class="kq-share-panel">
+
+    <div class="kq-share-overlay"></div>
+
+    <div class="kq-share-box">
+
+        <button type="button" class="kq-share-close"
+            aria-label="Close Share Panel">
+            &times;
+        </button>
+
+        <div class="kq-share-header">
+            <div class="kq-share-heading-icon">
+                <i class="fa-solid fa-share-nodes"></i>
+            </div>
+            <h2>SHARE THIS ID CARD</h2>
+            <h3>Let others know who I am.</h3>
+            <p>Choose your favourite platform</p>
+        </div>
+
+        <div class="kq-share-grid">
+
+            <button type="button" class="kq-social whatsapp"
+                data-share="whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>WhatsApp</span>
+            </button>
+
+            <button type="button" class="kq-social messenger"
+                data-share="messenger">
+                <i class="fa-brands fa-facebook-messenger"></i>
+                <span>Messenger</span>
+            </button>
+
+            <button type="button" class="kq-social instagram"
+                data-share="instagram">
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+            </button>
+
+            <button type="button" class="kq-social facebook"
+                data-share="facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+                <span>Facebook</span>
+            </button>
+
+            <button type="button" class="kq-social telegram"
+                data-share="telegram">
+                <i class="fa-brands fa-telegram"></i>
+                <span>Telegram</span>
+            </button>
+
+            <button type="button" class="kq-social linkedin"
+                data-share="linkedin">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+            </button>
+
+            <button type="button" class="kq-social sms"
+                data-share="sms">
+                <i class="fa-solid fa-comment-sms"></i>
+                <span>SMS</span>
+            </button>
+
+            <button type="button" class="kq-social copylink"
+                data-share="copy">
+                <i class="fa-solid fa-link"></i>
+                <span>Copy Link</span>
+            </button>
+
+        </div>
+
+        <div class="kq-share-footer">
+            KHAN QUEST • SHARE My IDENTITY
+        </div>
+
+    </div>
+
+</div>
+
+<!-- END SOCIAL SHARE PANEL -->
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</body>
+</html>
