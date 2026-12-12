@@ -3910,3 +3910,51 @@ opacity: 1;
     }
 
 }
+
+/* ==========================================
+   KHAN QUEST — BRAND HEADER ALIGNMENT FIX
+========================================== */
+
+.brand-header {
+    width: 100%;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 13px;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+.brand-logo {
+    flex-shrink: 0;
+    margin-left: 0;
+}
+
+.brand-text {
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.card-action-buttons {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* Small screen protection */
+
+@media screen and (max-width: 600px) {
+
+    .brand-header {
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+
+    .card-action-buttons {
+        margin-left: auto;
+    }
+
+}
+
